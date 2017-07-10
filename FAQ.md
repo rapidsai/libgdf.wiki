@@ -10,4 +10,4 @@ Currently, GDF is using the Apache Arrow format for exchanging data between GPU 
 
 ## When will this be ready?
 
-Right now GDF is very experimental and the features in libGDF and PyGDF are evolving rapidly.  Right now, we will be of greatest interest to developers, but we hope to have beta functionality ready for early adopter users before Sept 2017.
+Right now GDF is very experimental and the features in libGDF and PyGDF are evolving rapidly.  GDF will be of greatest interest to developers, but we hope to have beta functionality ready for early adopter users before Sept 2017.
